@@ -89,7 +89,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Delivered Power Platform automation replacing manual back-office workflows',
       'Established architecture and DevOps practices adopted across 12 enterprise teams',
     ],
-    image: 'assets/casino/silverskystake-thumb.jpg',
+    image: PX('3182812', 600),
   },
   {
     company: 'Presbyterian Healthcare Services',
@@ -102,7 +102,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Modernized enterprise systems onto Azure with .NET and SQL Server',
       'Built Power BI reporting on top of clinical and operational data',
     ],
-    image: 'assets/casino/7zone-casino-thumb.jpg',
+    image: PX('4173251', 600),
   },
   {
     company: 'Sandia National Laboratories',
@@ -115,7 +115,7 @@ export const EXPERIENCE: ExperienceItem[] = [
       'Hardened applications to DOE security standards',
       'Worked on enterprise architecture, integrations, and infrastructure upgrades',
     ],
-    image: 'assets/casino/silverskystake-blog.jpg',
+    image: PX('2280570', 600),
   },
 ];
 
@@ -134,8 +134,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['Power Apps', 'Power Automate', 'SharePoint', 'Power BI'],
     accent: '#0078d4',
-    image: 'assets/casino/7zone-casino-thumb.jpg',
-    gallery: ['assets/casino/7zone-casino-thumb.jpg'],
+    image: PX('3182773', 900),
+    gallery: [PX('3182773', 900), PX('3184292', 900)],
     repo: 'https://github.com/nathanielsims45/veragov-powerapps-power-automate',
   },
   {
@@ -152,8 +152,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['Power Apps', 'Power Automate', 'SharePoint'],
     accent: '#742774',
-    image: 'assets/casino/silverskystake-thumb.jpg',
-    gallery: ['assets/casino/silverskystake-thumb.jpg'],
+    image: PX('3183150', 900),
+    gallery: [PX('3183150', 900)],
     repo: 'https://github.com/nathanielsims45',
   },
   {
@@ -170,8 +170,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['Azure OpenAI', 'Azure', 'C#', '.NET'],
     accent: '#412991',
-    image: 'assets/casino/runeverse-hero.jpg',
-    gallery: ['assets/casino/runeverse-hero.jpg'],
+    image: PX('8386440', 900),
+    gallery: [PX('8386440', 900)],
     repo: 'https://github.com/nathanielsims45',
   },
   {
@@ -188,8 +188,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['ASP.NET Core', 'Azure SQL', 'Power BI', 'C#'],
     accent: '#7c5cff',
-    image: 'assets/casino/nftui-hero.jpg',
-    gallery: ['assets/casino/nftui-hero.jpg'],
+    image: PX('590016', 900),
+    gallery: [PX('590016', 900)],
     repo: 'https://github.com/nathanielsims45',
   },
   {
@@ -206,8 +206,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['Azure', 'SQL Server', 'Power BI', '.NET'],
     accent: '#38bdf8',
-    image: 'assets/casino/tournaments-hero.jpg',
-    gallery: ['assets/casino/tournaments-hero.jpg'],
+    image: PX('3861969', 900),
+    gallery: [PX('3861969', 900)],
     repo: 'https://github.com/nathanielsims45',
   },
   {
@@ -224,8 +224,8 @@ export const PROJECTS: ProjectItem[] = [
     ],
     tech: ['Power Apps', 'Power Automate', 'SharePoint'],
     accent: '#34d399',
-    image: 'assets/casino/maxibet-hero.jpg',
-    gallery: ['assets/casino/maxibet-hero.jpg'],
+    image: PX('4386466', 900),
+    gallery: [PX('4386466', 900)],
     repo: 'https://github.com/nathanielsims45',
   },
 ];
